@@ -3,8 +3,7 @@
 This project studies how drought and high temperatures may constrain power
 generation at European nuclear plants. The planned work covers short-term
 operations and longer-term climate scenarios. The current app maps operating
-plants that cool with fresh water; the cooling-impact model is still under
-development.
+plants that cool with fresh water.
 
 ## Repository layout
 
